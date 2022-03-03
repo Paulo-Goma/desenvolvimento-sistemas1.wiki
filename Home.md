@@ -14,7 +14,7 @@ Aplicativo que mostra os locais certos para descarte de chips, baterias usados.
 
 3. A descrição do software será um aplicativo de celular que conseguirá mostrar os principais lugares de descarte de chips e baterias no mapa, em diversas regiões. Então aparecerá o ícone de onde estão localizados esses lixos de bateria e chips.
 
-4. Os usuários são pessoas que utilizam aparelhos eletrônicos, adultos e jovens. As pessoas que estão envolvidas são desenvolvedoras de software, designer gráfico. Os clientes são pessoas interessadas em ajudar na demanda de chips, pessoas preocupadas com o meio ambiente porque dependendo de como os chips e baterias são descartadas podem prejudicar a poluição.
+4. Os usuários são pessoas que utilizam aparelhos eletrônicos, adultos e jovens. As pessoas que estão envolvidas são desenvolvedoras de software, designer gráfico. Os clientes são pessoas interessadas em ajudar na demanda de chips, pessoas preocupadas com o meio ambiente porque dependendo de como os chips e baterias são descartadas podem aumentar a poluição. Neste caso, temos as pessoas que vão desenvolver o software, as pessoas que vão utilizá-lo, que são as pessoas dispostas a colaborar com o descarte adequado, e por último, o destinatário/destino destes produtos, empresas ou outros, responsáveis por recolher os produtos.
 
 5. É necessário que empresas que trabalham disponibilizem mapas para poder divulgar pontos específicos que possuem descarte de lixo de chips e baterias e consiga disponibilizar a edição/adição de ícones no próprio mapa. Para o app (como vamos faze-lo/desenvolve-lo), quando tivermos a ideia mais amadurecida, vamos discutir melhor a forma mais adequada de começar ele.
 
