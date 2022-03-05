@@ -3,7 +3,7 @@ Welcome to the desenvolvimento-sistemas1 wiki!
 # desenvolvimento-sistemas1
 Grupo: Louis, Luma, Paulo
 
-First Project (FP)
+Fox Project (FP)
 
 
 Aplicativo que mostra os locais certos para descarte de chips, baterias usados.
