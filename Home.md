@@ -25,3 +25,5 @@ Aplicativo que mostra os locais certos para descarte de chips, baterias usados.
 8. O risco é que esse aplicativo não terá alcance suficiente de pessoas para descartar esses chips e baterias e não conseguirá ter a demanda de chips para reutiliza-los. E também que o mapa não mostre os lugares certos onde descartar esses chips e baterias.
 
 OBS.: inicialmente pretendemos manter assim, mas com a possibilidade de incrementar e disponibilizar quem sabe outros tipos de materiais para reciclagem, de acordo com a necessidade, ou mesmo criar outras opções visando facilitar o acesso ao descarte adequado.
+
+![](https://cdn.discordapp.com/attachments/961080617011920936/961082127380783154/Captura_de_Tela_1387.png)
