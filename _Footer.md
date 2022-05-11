@@ -4,3 +4,5 @@ TG3
 tg3
 
 TG4:
+https://cdn.discordapp.com/attachments/966806178287996961/973768594603270144/IMG_20220510_230721.jpg
+obs: nao deu pra tirar um print a tempo.
