@@ -4,5 +4,12 @@ TG3
 tg3
 
 TG4:
-https://cdn.discordapp.com/attachments/966806178287996961/973768594603270144/IMG_20220510_230721.jpg
+![]https://cdn.discordapp.com/attachments/966806178287996961/973768594603270144/IMG_20220510_230721.jpg
 obs: nao deu pra tirar um print a tempo.
+TG5
+![]https://cdn.discordapp.com/attachments/943629600137810027/981973749836443648/WhatsApp_Image_2022-06-02_at_13.22.26.jpeg
+
+TG6
+![]https://cdn.discordapp.com/attachments/943629600137810027/981973750268428359/WhatsApp_Image_2022-06-02_at_13.22.46.jpeg
+
+![]https://cdn.discordapp.com/attachments/943629600137810027/981973750754988092/WhatsApp_Image_2022-06-02_at_13.22.53.jpeg
